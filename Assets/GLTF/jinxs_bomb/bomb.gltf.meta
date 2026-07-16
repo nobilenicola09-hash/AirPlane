@@ -1,0 +1,115 @@
+fileFormatVersion: 2
+guid: 3b06a8efd00946f46923a59f43f91fc7
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 804e1ce4c496647cfa3f1a1134187c71, type: 3}
+  _removeEmptyRootObjects: 1
+  _scaleFactor: 0.5
+  _deduplicateResources: 0
+  _deduplicatedStatistics:
+    meshCountBefore: 0
+    meshCountAfter: 0
+    textureCountBefore: 0
+    textureCountAfter: 0
+  _maximumLod: 300
+  _readWriteEnabled: 1
+  _generateColliders: 0
+  _addColliders: 0
+  _swapUvs: 0
+  _generateLightmapUVs: 0
+  _importBlendShapeNames: 1
+  _blendShapeFrameWeight:
+    _option: 0
+    _multiplier: 1
+  _importNormals: 0
+  _importTangents: 0
+  _importCamera: 2
+  _importAnimations: 2
+  _mecanimHumanoidFlip: 0
+  _addAnimatorComponent: 0
+  _animationLoopTime: 1
+  _animationLoopPose: 0
+  _importMaterials: 1
+  _enableGpuInstancing: 0
+  _texturesReadWriteEnabled: 1
+  _generateMipMaps: 1
+  _useSceneNameIdentifier: 1
+  _textureCompression: -50
+  _gltfAsset: '<b>Generator: </b>Sketchfab-14.13.0
+
+    <b>Version: </b>2.0
+
+    
+
+    <b>Extras:
+    </b>
+
+'
+  optimizeGameObjects: 0
+  materials:
+  - {fileID: 2508732991345104386, guid: 3b06a8efd00946f46923a59f43f91fc7, type: 3}
+  - {fileID: 1352677830734099856, guid: 3b06a8efd00946f46923a59f43f91fc7, type: 3}
+  - {fileID: 5561349426305759274, guid: 3b06a8efd00946f46923a59f43f91fc7, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 9cd702a794733ed4c9507d3625a29294, type: 3}
+  - {fileID: 2800000, guid: 73ed20df283210f4299d2a41c19cc073, type: 3}
+  - {fileID: 2800000, guid: 382b671194b47204a9f63e1a2c9e252f, type: 3}
+  - {fileID: 2800000, guid: 68728eb42dcde424d9ff18ef5ce354b2, type: 3}
+  - {fileID: 2800000, guid: 454b7af295c4de5488e3a325360da33a, type: 3}
+  - {fileID: 2800000, guid: 1ac52976f117f8e4582ae52e6d6bab57, type: 3}
+  - {fileID: 2800000, guid: ea5a54c5ab404a943bdbc42562da4a44, type: 3}
+  - {fileID: 2800000, guid: 71fc3de6464f0f649aafeadc9124d4d0, type: 3}
+  - {fileID: 2800000, guid: c1cb208f85c8ac547858cca0fd75260c, type: 3}
+  - {fileID: 2800000, guid: 39ff0765356d68742b681ab07b6639e8, type: 3}
+  - {fileID: 2800000, guid: 1e85583cb19babe4e98448ad1ba409c8, type: 3}
+  - {fileID: 2800000, guid: dd07f0ad9b177144baf119d3928411a9, type: 3}
+  hasSceneData: 1
+  hasAnimationData: 0
+  hasMaterialData: 1
+  hasTextureData: 1
+  animations: []
+  _extensions: []
+  _textures:
+  - texture: {fileID: 2800000, guid: 9cd702a794733ed4c9507d3625a29294, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: 2800000, guid: 73ed20df283210f4299d2a41c19cc073, type: 3}
+    shouldBeLinear: 1
+    shouldBeNormalMap: 0
+  - texture: {fileID: 2800000, guid: 382b671194b47204a9f63e1a2c9e252f, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: 2800000, guid: 68728eb42dcde424d9ff18ef5ce354b2, type: 3}
+    shouldBeLinear: 1
+    shouldBeNormalMap: 1
+  - texture: {fileID: 2800000, guid: 454b7af295c4de5488e3a325360da33a, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: 2800000, guid: 1ac52976f117f8e4582ae52e6d6bab57, type: 3}
+    shouldBeLinear: 1
+    shouldBeNormalMap: 0
+  - texture: {fileID: 2800000, guid: ea5a54c5ab404a943bdbc42562da4a44, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: 2800000, guid: 71fc3de6464f0f649aafeadc9124d4d0, type: 3}
+    shouldBeLinear: 1
+    shouldBeNormalMap: 1
+  - texture: {fileID: 2800000, guid: c1cb208f85c8ac547858cca0fd75260c, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: 2800000, guid: 39ff0765356d68742b681ab07b6639e8, type: 3}
+    shouldBeLinear: 1
+    shouldBeNormalMap: 0
+  - texture: {fileID: 2800000, guid: 1e85583cb19babe4e98448ad1ba409c8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: 2800000, guid: dd07f0ad9b177144baf119d3928411a9, type: 3}
+    shouldBeLinear: 1
+    shouldBeNormalMap: 1
+  _mainAssetIdentifier: scenes/Sketchfab_Scene
+  _importPlugins: []
